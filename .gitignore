@@ -1,5 +1,0 @@
-.venv/
-.buildozer/
-bin/
-__pycache/
-*.pyc
