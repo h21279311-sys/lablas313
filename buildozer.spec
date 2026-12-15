@@ -280,7 +280,7 @@ android.build_tools = 33.0.2
 # (str) Android logcat filters to use
 #android.logcat_filters = *:S python:D
 
-# (bool) Android logcat only display log for activity's pid
+# (bool) Android logcat onhttps://github.com/h21279311-sys/lablas313/actions/runs/49639139294/job/152880915844ly display log for activity's pid
 #android.logcat_pid_only = False
 
 # (str) Android additional adb arguments

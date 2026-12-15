@@ -40,7 +40,10 @@ jobs:
           key: buildozer-${{ runner.os }}-${{ hashFiles('buildozer.spec') }}
           restore-keys: |
             buildozer-${{ runner.os }}-
-
+      - name: Accept Android SDK licenses and install build-tools
+        run: |
+          yes | sdkmanager --sdk_root=${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk} "platforms;android-33" "build-tools;33.0.2" || true
+          
       - name: Build APK with Buildozer
         run: |
           buildozer android debug
